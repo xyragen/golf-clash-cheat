@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (C) 2026 Xyragen
+  SPDX-License-Identifier: GPL-3.0-or-later
+-->
+<resources>
+    <string name="app_name">Golf Clash Autopilot</string>
+    <string name="accessibility_label">Golf Clash Autopilot</string>
+    <string name="accessibility_description">Lets the autopilot dispatch taps and drags for your Golf Clash shots. Enable it only while playing.</string>
+</resources>

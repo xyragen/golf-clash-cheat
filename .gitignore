@@ -22,3 +22,13 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Android build output, local tooling and reference images
+.gradle/
+build/
+local.properties
+.tools/
+.refs/
+
+# The Gradle wrapper jar is part of the build tooling
+!gradle/wrapper/gradle-wrapper.jar
